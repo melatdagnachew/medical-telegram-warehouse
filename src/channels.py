@@ -1,0 +1,5 @@
+CHANNELS = [
+    "CheMed123",
+    "lobelia4cosmetics",
+    "tikvahpharma",
+]
