@@ -1,0 +1,13 @@
+Loading data/raw/telegram_messages/2026-06-30/CheMed123.json
+Loading data/raw/telegram_messages/2026-06-30/tikvahpharma.json
+Loading data/raw/telegram_messages/2026-06-30/lobelia4cosmetics.json
+Loading data/raw/telegram_messages/2026-07-02/CheMed123.json
+Loading data/raw/telegram_messages/2026-07-02/tikvahpharma.json
+Loading data/raw/telegram_messages/2026-07-02/lobelia4cosmetics.json
+Loading data/raw/telegram_messages/2026-06-29/CheMed123.json
+Loading data/raw/telegram_messages/2026-06-29/tikvahpharma.json
+Loading data/raw/telegram_messages/2026-06-29/lobelia4cosmetics.json
+All JSON files loaded successfully!
+Raw table created successfully!
+Raw schema created successfully!
+Connected to PostgreSQL!

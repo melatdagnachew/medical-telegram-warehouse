@@ -1,0 +1,869 @@
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26693.jpg: 640x480 (no detections), 46.2ms
+Speed: 3.0ms preprocess, 46.2ms inference, 6.0ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26687.jpg: 640x576 1 book, 40.5ms
+Speed: 1.1ms preprocess, 40.5ms inference, 5.9ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26650.jpg: 640x480 (no detections), 29.0ms
+Speed: 1.2ms preprocess, 29.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26644.jpg: 640x480 2 bottles, 28.8ms
+Speed: 1.5ms preprocess, 28.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26678.jpg: 640x640 1 orange, 1 teddy bear, 42.1ms
+Speed: 1.3ms preprocess, 42.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26724.jpg: 640x480 1 orange, 31.4ms
+Speed: 1.0ms preprocess, 31.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26730.jpg: 640x640 (no detections), 40.6ms
+Speed: 1.3ms preprocess, 40.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26718.jpg: 640x448 1 traffic light, 1 bottle, 27.5ms
+Speed: 0.9ms preprocess, 27.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26719.jpg: 640x512 1 person, 34.4ms
+Speed: 1.2ms preprocess, 34.4ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26731.jpg: 640x640 (no detections), 40.3ms
+Speed: 1.3ms preprocess, 40.3ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26725.jpg: 544x640 1 book, 35.6ms
+Speed: 1.3ms preprocess, 35.6ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26679.jpg: 640x512 1 bottle, 34.3ms
+Speed: 1.2ms preprocess, 34.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26645.jpg: 640x480 2 bottles, 30.4ms
+Speed: 1.0ms preprocess, 30.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26651.jpg: 640x448 1 cup, 27.9ms
+Speed: 0.9ms preprocess, 27.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26686.jpg: 640x512 2 sports balls, 33.0ms
+Speed: 1.1ms preprocess, 33.0ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26692.jpg: 640x512 (no detections), 32.8ms
+Speed: 1.5ms preprocess, 32.8ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26684.jpg: 640x576 1 book, 36.5ms
+Speed: 1.1ms preprocess, 36.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26690.jpg: 640x384 1 bottle, 1 cake, 24.3ms
+Speed: 0.7ms preprocess, 24.3ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 384)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26647.jpg: 544x640 1 book, 36.3ms
+Speed: 1.6ms preprocess, 36.3ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26653.jpg: 640x480 4 bottles, 30.3ms
+Speed: 0.9ms preprocess, 30.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26733.jpg: 640x480 (no detections), 30.5ms
+Speed: 1.2ms preprocess, 30.5ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26727.jpg: 640x640 (no detections), 40.0ms
+Speed: 1.2ms preprocess, 40.0ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26726.jpg: 640x640 (no detections), 40.5ms
+Speed: 1.3ms preprocess, 40.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26732.jpg: 640x512 1 cell phone, 33.9ms
+Speed: 1.2ms preprocess, 33.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26652.jpg: 640x640 (no detections), 41.5ms
+Speed: 1.4ms preprocess, 41.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26646.jpg: 640x480 1 orange, 31.5ms
+Speed: 1.0ms preprocess, 31.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26691.jpg: 640x544 (no detections), 36.0ms
+Speed: 1.4ms preprocess, 36.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26685.jpg: 640x512 (no detections), 34.3ms
+Speed: 1.3ms preprocess, 34.3ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26681.jpg: 640x640 1 bottle, 41.6ms
+Speed: 1.2ms preprocess, 41.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26695.jpg: 640x640 1 person, 1 stop sign, 42.2ms
+Speed: 1.3ms preprocess, 42.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26642.jpg: 640x640 1 person, 1 stop sign, 41.4ms
+Speed: 1.2ms preprocess, 41.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26656.jpg: 640x544 1 donut, 1 cell phone, 34.8ms
+Speed: 1.1ms preprocess, 34.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26736.jpg: 640x640 (no detections), 40.3ms
+Speed: 1.3ms preprocess, 40.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26722.jpg: 640x512 1 bottle, 34.4ms
+Speed: 1.3ms preprocess, 34.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26723.jpg: 640x480 1 bottle, 29.6ms
+Speed: 1.0ms preprocess, 29.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26737.jpg: 640x608 (no detections), 38.6ms
+Speed: 1.1ms preprocess, 38.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26657.jpg: 640x640 (no detections), 42.2ms
+Speed: 1.3ms preprocess, 42.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26643.jpg: 640x544 (no detections), 35.6ms
+Speed: 1.6ms preprocess, 35.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26694.jpg: 640x512 1 cell phone, 34.3ms
+Speed: 1.2ms preprocess, 34.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26680.jpg: 640x512 1 person, 34.7ms
+Speed: 1.3ms preprocess, 34.7ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26696.jpg: 640x544 (no detections), 35.9ms
+Speed: 1.3ms preprocess, 35.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26682.jpg: 640x544 (no detections), 40.1ms
+Speed: 1.1ms preprocess, 40.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26669.jpg: 640x640 (no detections), 41.1ms
+Speed: 1.3ms preprocess, 41.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26655.jpg: 640x576 1 book, 38.1ms
+Speed: 1.2ms preprocess, 38.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26641.jpg: 640x640 (no detections), 41.1ms
+Speed: 1.3ms preprocess, 41.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26709.jpg: 640x640 1 person, 1 book, 42.5ms
+Speed: 1.4ms preprocess, 42.5ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26721.jpg: 640x640 1 bottle, 41.5ms
+Speed: 1.2ms preprocess, 41.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26735.jpg: 640x640 (no detections), 41.6ms
+Speed: 1.2ms preprocess, 41.6ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26734.jpg: 640x544 1 bottle, 35.8ms
+Speed: 1.5ms preprocess, 35.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26720.jpg: 640x640 1 orange, 1 teddy bear, 42.8ms
+Speed: 1.2ms preprocess, 42.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26708.jpg: 640x640 1 bottle, 41.5ms
+Speed: 1.3ms preprocess, 41.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26640.jpg: 640x544 1 bottle, 35.9ms
+Speed: 1.3ms preprocess, 35.9ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26654.jpg: 640x480 5 bottles, 34.4ms
+Speed: 1.0ms preprocess, 34.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26668.jpg: 640x544 1 bottle, 44.3ms
+Speed: 2.1ms preprocess, 44.3ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26683.jpg: 640x544 2 cups, 1 book, 39.8ms
+Speed: 1.2ms preprocess, 39.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26697.jpg: 640x448 1 traffic light, 1 bottle, 33.1ms
+Speed: 1.0ms preprocess, 33.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26633.jpg: 640x640 1 cup, 1 fork, 1 knife, 42.5ms
+Speed: 1.4ms preprocess, 42.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26627.jpg: 640x512 (no detections), 35.3ms
+Speed: 1.5ms preprocess, 35.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26784.jpg: 640x576 (no detections), 37.3ms
+Speed: 1.2ms preprocess, 37.3ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26790.jpg: 640x640 1 person, 41.0ms
+Speed: 1.3ms preprocess, 41.0ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26747.jpg: 640x544 1 donut, 1 cell phone, 36.8ms
+Speed: 1.1ms preprocess, 36.8ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26753.jpg: 640x640 1 clock, 41.7ms
+Speed: 1.3ms preprocess, 41.7ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26752.jpg: 640x544 1 donut, 1 cell phone, 40.2ms
+Speed: 1.2ms preprocess, 40.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26746.jpg: 640x576 1 book, 38.4ms
+Speed: 1.1ms preprocess, 38.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26791.jpg: 640x480 1 bottle, 1 dining table, 30.6ms
+Speed: 1.0ms preprocess, 30.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26785.jpg: 640x640 1 person, 1 stop sign, 43.2ms
+Speed: 1.4ms preprocess, 43.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26632.jpg: 640x576 1 book, 37.2ms
+Speed: 1.2ms preprocess, 37.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26630.jpg: 640x640 (no detections), 42.3ms
+Speed: 1.3ms preprocess, 42.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26793.jpg: 640x480 1 bottle, 32.2ms
+Speed: 0.9ms preprocess, 32.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26787.jpg: 640x640 (no detections), 41.5ms
+Speed: 1.3ms preprocess, 41.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26750.jpg: 640x544 (no detections), 35.0ms
+Speed: 1.3ms preprocess, 35.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26744.jpg: 640x544 1 bottle, 36.7ms
+Speed: 1.6ms preprocess, 36.7ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26778.jpg: 640x480 (no detections), 31.2ms
+Speed: 0.9ms preprocess, 31.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26779.jpg: 640x480 (no detections), 31.5ms
+Speed: 0.9ms preprocess, 31.5ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26745.jpg: 640x640 (no detections), 42.6ms
+Speed: 1.7ms preprocess, 42.6ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26751.jpg: 640x288 1 bottle, 21.8ms
+Speed: 0.6ms preprocess, 21.8ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 288)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26786.jpg: 640x544 (no detections), 37.1ms
+Speed: 1.3ms preprocess, 37.1ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26792.jpg: 640x480 1 bottle, 32.2ms
+Speed: 1.0ms preprocess, 32.2ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26631.jpg: 640x640 (no detections), 43.9ms
+Speed: 1.2ms preprocess, 43.9ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26635.jpg: 640x640 (no detections), 42.9ms
+Speed: 1.1ms preprocess, 42.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26796.jpg: 640x576 1 book, 37.4ms
+Speed: 1.1ms preprocess, 37.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26782.jpg: 640x576 1 book, 38.6ms
+Speed: 1.1ms preprocess, 38.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26769.jpg: 640x448 1 bottle, 29.4ms
+Speed: 1.1ms preprocess, 29.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26755.jpg: 640x512 1 person, 36.4ms
+Speed: 1.2ms preprocess, 36.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26741.jpg: 640x640 (no detections), 43.2ms
+Speed: 1.2ms preprocess, 43.2ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26740.jpg: 640x640 1 person, 1 book, 42.8ms
+Speed: 1.3ms preprocess, 42.8ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26754.jpg: 640x640 1 bottle, 45.0ms
+Speed: 1.2ms preprocess, 45.0ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26768.jpg: 640x640 1 person, 1 book, 43.6ms
+Speed: 1.3ms preprocess, 43.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26783.jpg: 640x544 1 donut, 1 cell phone, 35.6ms
+Speed: 1.1ms preprocess, 35.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26634.jpg: 640x512 (no detections), 38.9ms
+Speed: 1.2ms preprocess, 38.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26636.jpg: 640x512 2 sports balls, 35.5ms
+Speed: 1.3ms preprocess, 35.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26781.jpg: 640x480 1 refrigerator, 1 book, 33.2ms
+Speed: 0.9ms preprocess, 33.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26795.jpg: 640x640 (no detections), 42.6ms
+Speed: 1.5ms preprocess, 42.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26742.jpg: 640x480 11 bottles, 31.6ms
+Speed: 1.0ms preprocess, 31.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26756.jpg: 640x640 1 bottle, 44.4ms
+Speed: 1.2ms preprocess, 44.4ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26757.jpg: 640x640 (no detections), 41.5ms
+Speed: 1.3ms preprocess, 41.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26743.jpg: 640x640 (no detections), 42.4ms
+Speed: 1.2ms preprocess, 42.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26794.jpg: 640x480 1 bottle, 30.8ms
+Speed: 0.9ms preprocess, 30.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26780.jpg: 640x480 1 bottle, 31.4ms
+Speed: 0.9ms preprocess, 31.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26637.jpg: 640x640 1 bottle, 42.0ms
+Speed: 1.7ms preprocess, 42.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26766.jpg: 640x640 1 person, 43.7ms
+Speed: 1.2ms preprocess, 43.7ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26772.jpg: 640x480 2 bottles, 31.9ms
+Speed: 0.9ms preprocess, 31.9ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26773.jpg: 640x480 2 bottles, 31.3ms
+Speed: 0.9ms preprocess, 31.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26767.jpg: 640x640 1 bottle, 42.5ms
+Speed: 1.3ms preprocess, 42.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26639.jpg: 640x640 (no detections), 43.8ms
+Speed: 1.2ms preprocess, 43.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26771.jpg: 640x640 (no detections), 44.0ms
+Speed: 1.2ms preprocess, 44.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26765.jpg: 640x608 (no detections), 42.0ms
+Speed: 1.1ms preprocess, 42.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26759.jpg: 640x640 (no detections), 42.6ms
+Speed: 1.1ms preprocess, 42.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26758.jpg: 640x640 (no detections), 43.9ms
+Speed: 1.3ms preprocess, 43.9ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26764.jpg: 640x544 1 person, 36.5ms
+Speed: 1.4ms preprocess, 36.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26770.jpg: 640x512 1 cell phone, 35.5ms
+Speed: 1.2ms preprocess, 35.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26638.jpg: 640x640 (no detections), 41.6ms
+Speed: 1.1ms preprocess, 41.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26628.jpg: 640x480 (no detections), 32.2ms
+Speed: 1.1ms preprocess, 32.2ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26748.jpg: 640x576 (no detections), 37.8ms
+Speed: 1.2ms preprocess, 37.8ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26774.jpg: 640x480 (no detections), 41.1ms
+Speed: 0.9ms preprocess, 41.1ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26760.jpg: 640x512 2 sports balls, 36.3ms
+Speed: 1.0ms preprocess, 36.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26761.jpg: 640x512 (no detections), 36.2ms
+Speed: 1.3ms preprocess, 36.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26775.jpg: 640x480 (no detections), 30.0ms
+Speed: 1.1ms preprocess, 30.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26749.jpg: 640x640 1 person, 1 stop sign, 41.7ms
+Speed: 1.3ms preprocess, 41.7ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26629.jpg: 640x544 2 cups, 1 book, 35.6ms
+Speed: 1.0ms preprocess, 35.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26788.jpg: 640x640 (no detections), 41.0ms
+Speed: 1.3ms preprocess, 41.0ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26763.jpg: 640x480 10 bottles, 1 cup, 1 dining table, 31.5ms
+Speed: 0.9ms preprocess, 31.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26777.jpg: 640x480 2 bottles, 1 cell phone, 30.9ms
+Speed: 0.9ms preprocess, 30.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26776.jpg: 640x480 (no detections), 30.2ms
+Speed: 0.9ms preprocess, 30.2ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26762.jpg: 640x576 1 book, 36.3ms
+Speed: 1.1ms preprocess, 36.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 576)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26789.jpg: 640x608 (no detections), 39.6ms
+Speed: 1.2ms preprocess, 39.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26671.jpg: 640x640 (no detections), 43.1ms
+Speed: 1.2ms preprocess, 43.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26665.jpg: 640x640 1 person, 1 stop sign, 42.6ms
+Speed: 1.2ms preprocess, 42.6ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26659.jpg: 640x640 (no detections), 42.8ms
+Speed: 1.0ms preprocess, 42.8ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26705.jpg: 640x544 1 person, 37.2ms
+Speed: 1.3ms preprocess, 37.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26711.jpg: 640x640 1 clock, 40.8ms
+Speed: 1.3ms preprocess, 40.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26739.jpg: 640x640 1 bottle, 42.2ms
+Speed: 1.3ms preprocess, 42.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26738.jpg: 640x640 1 person, 41.4ms
+Speed: 1.3ms preprocess, 41.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26710.jpg: 640x448 1 bottle, 28.9ms
+Speed: 1.1ms preprocess, 28.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26704.jpg: 640x480 10 bottles, 1 cup, 1 dining table, 30.6ms
+Speed: 1.0ms preprocess, 30.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26658.jpg: 640x640 1 bottle, 40.7ms
+Speed: 1.2ms preprocess, 40.7ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26664.jpg: 640x544 (no detections), 36.5ms
+Speed: 1.3ms preprocess, 36.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26670.jpg: 640x640 (no detections), 41.1ms
+Speed: 1.3ms preprocess, 41.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26699.jpg: 640x384 (no detections), 24.9ms
+Speed: 1.0ms preprocess, 24.9ms inference, 0.2ms postprocess per image at shape (1, 3, 640, 384)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26666.jpg: 640x544 (no detections), 35.7ms
+Speed: 1.4ms preprocess, 35.7ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26672.jpg: 640x480 10 bottles, 1 cup, 1 dining table, 29.8ms
+Speed: 1.0ms preprocess, 29.8ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26712.jpg: 640x480 10 bottles, 1 cup, 1 dining table, 30.7ms
+Speed: 1.0ms preprocess, 30.7ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26706.jpg: 640x608 (no detections), 40.6ms
+Speed: 1.1ms preprocess, 40.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26707.jpg: 640x640 1 person, 43.6ms
+Speed: 1.3ms preprocess, 43.6ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26713.jpg: 640x544 1 person, 37.3ms
+Speed: 1.4ms preprocess, 37.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26673.jpg: 640x544 1 person, 37.5ms
+Speed: 1.3ms preprocess, 37.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26667.jpg: 640x480 (no detections), 30.2ms
+Speed: 1.1ms preprocess, 30.2ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26698.jpg: 640x640 1 bottle, 42.0ms
+Speed: 1.2ms preprocess, 42.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26688.jpg: 640x544 1 donut, 1 cell phone, 37.8ms
+Speed: 1.1ms preprocess, 37.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26663.jpg: 640x640 1 person, 1 stop sign, 45.3ms
+Speed: 1.6ms preprocess, 45.3ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26677.jpg: 640x384 (no detections), 29.6ms
+Speed: 0.9ms preprocess, 29.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 384)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26717.jpg: 640x640 1 dining table, 50.1ms
+Speed: 1.5ms preprocess, 50.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26703.jpg: 640x640 1 bottle, 42.8ms
+Speed: 1.2ms preprocess, 42.8ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26702.jpg: 640x512 1 person, 35.8ms
+Speed: 1.3ms preprocess, 35.8ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26716.jpg: 640x480 1 dining table, 33.2ms
+Speed: 1.1ms preprocess, 33.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26676.jpg: 640x640 1 bottle, 44.5ms
+Speed: 1.2ms preprocess, 44.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26662.jpg: 640x512 1 cell phone, 35.6ms
+Speed: 1.3ms preprocess, 35.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26689.jpg: 640x512 1 bottle, 33.5ms
+Speed: 1.2ms preprocess, 33.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26648.jpg: 640x640 (no detections), 43.6ms
+Speed: 1.2ms preprocess, 43.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26674.jpg: 640x640 (no detections), 44.4ms
+Speed: 1.2ms preprocess, 44.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26660.jpg: 640x640 (no detections), 42.9ms
+Speed: 1.3ms preprocess, 42.9ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26728.jpg: 640x512 (no detections), 35.4ms
+Speed: 1.5ms preprocess, 35.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26700.jpg: 640x640 1 orange, 1 teddy bear, 43.3ms
+Speed: 1.2ms preprocess, 43.3ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26714.jpg: 640x640 2 persons, 42.2ms
+Speed: 1.2ms preprocess, 42.2ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26715.jpg: 640x544 (no detections), 37.8ms
+Speed: 1.3ms preprocess, 37.8ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26701.jpg: 640x512 1 bottle, 34.8ms
+Speed: 1.2ms preprocess, 34.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26729.jpg: 640x448 1 cup, 29.3ms
+Speed: 0.9ms preprocess, 29.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26661.jpg: 640x544 1 bottle, 36.2ms
+Speed: 1.3ms preprocess, 36.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26675.jpg: 640x448 1 traffic light, 1 bottle, 28.3ms
+Speed: 0.9ms preprocess, 28.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/lobelia4cosmetics/26649.jpg: 640x512 (no detections), 35.0ms
+Speed: 1.5ms preprocess, 35.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 512)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/77.jpg: 640x640 4 bottles, 41.2ms
+Speed: 1.4ms preprocess, 41.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/88.jpg: 640x640 (no detections), 41.5ms
+Speed: 1.5ms preprocess, 41.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/76.jpg: 640x352 1 person, 2 chairs, 23.7ms
+Speed: 0.8ms preprocess, 23.7ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 352)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/74.jpg: 640x640 (no detections), 41.8ms
+Speed: 1.4ms preprocess, 41.8ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/60.jpg: 640x640 (no detections), 43.2ms
+Speed: 1.4ms preprocess, 43.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/48.jpg: 640x640 (no detections), 42.9ms
+Speed: 1.4ms preprocess, 42.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/49.jpg: 640x640 1 frisbee, 3 kites, 40.8ms
+Speed: 1.4ms preprocess, 40.8ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/75.jpg: 640x640 1 person, 41.5ms
+Speed: 1.5ms preprocess, 41.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/59.jpg: 640x640 1 bottle, 40.8ms
+Speed: 1.4ms preprocess, 40.8ms inference, 1.0ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/71.jpg: 640x288 2 persons, 21.5ms
+Speed: 0.6ms preprocess, 21.5ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 288)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/64.jpg: 640x640 2 persons, 1 banana, 1 remote, 41.1ms
+Speed: 1.5ms preprocess, 41.1ms inference, 0.9ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/70.jpg: 640x384 1 person, 1 potted plant, 1 book, 24.5ms
+Speed: 0.9ms preprocess, 24.5ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 384)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/58.jpg: 544x640 1 bottle, 36.8ms
+Speed: 1.2ms preprocess, 36.8ms inference, 0.5ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/67.jpg: 640x640 1 stop sign, 1 book, 42.0ms
+Speed: 1.4ms preprocess, 42.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/9.jpg: 544x640 1 bottle, 35.5ms
+Speed: 1.1ms preprocess, 35.5ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/14.jpg: 640x480 (no detections), 31.9ms
+Speed: 1.2ms preprocess, 31.9ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/29.jpg: 640x480 3 persons, 1 surfboard, 31.4ms
+Speed: 1.2ms preprocess, 31.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/15.jpg: 640x640 (no detections), 43.0ms
+Speed: 1.4ms preprocess, 43.0ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/17.jpg: 640x480 11 bottles, 31.1ms
+Speed: 1.2ms preprocess, 31.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/13.jpg: 640x640 4 hot dogs, 2 donuts, 42.4ms
+Speed: 1.3ms preprocess, 42.4ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/39.jpg: 320x640 8 mouses, 23.0ms
+Speed: 0.7ms preprocess, 23.0ms inference, 0.4ms postprocess per image at shape (1, 3, 320, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/11.jpg: 640x640 1 clock, 41.3ms
+Speed: 1.5ms preprocess, 41.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/10.jpg: 640x640 (no detections), 41.3ms
+Speed: 1.4ms preprocess, 41.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/38.jpg: 544x640 (no detections), 36.8ms
+Speed: 1.1ms preprocess, 36.8ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/21.jpg: 640x640 1 bird, 41.9ms
+Speed: 1.7ms preprocess, 41.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/34.jpg: 544x640 (no detections), 35.8ms
+Speed: 1.1ms preprocess, 35.8ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/20.jpg: 480x640 2 persons, 2 dining tables, 31.8ms
+Speed: 1.2ms preprocess, 31.8ms inference, 0.4ms postprocess per image at shape (1, 3, 480, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/22.jpg: 544x640 1 stop sign, 36.4ms
+Speed: 1.1ms preprocess, 36.4ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/23.jpg: 544x640 1 cell phone, 35.8ms
+Speed: 1.2ms preprocess, 35.8ms inference, 0.5ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/33.jpg: 544x640 2 oranges, 1 book, 37.1ms
+Speed: 1.3ms preprocess, 37.1ms inference, 0.7ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/27.jpg: 544x640 (no detections), 36.0ms
+Speed: 1.1ms preprocess, 36.0ms inference, 0.3ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/26.jpg: 544x640 1 person, 1 cup, 2 books, 36.7ms
+Speed: 1.4ms preprocess, 36.7ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/32.jpg: 544x640 1 person, 36.5ms
+Speed: 1.3ms preprocess, 36.5ms inference, 0.5ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/18.jpg: 544x640 (no detections), 36.2ms
+Speed: 1.1ms preprocess, 36.2ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/30.jpg: 544x640 1 person, 37.1ms
+Speed: 1.2ms preprocess, 37.1ms inference, 0.5ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/31.jpg: 640x480 11 bottles, 30.6ms
+Speed: 1.2ms preprocess, 30.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/25.jpg: 544x640 1 person, 1 cell phone, 37.0ms
+Speed: 1.1ms preprocess, 37.0ms inference, 0.5ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/19.jpg: 480x640 2 persons, 2 dining tables, 32.1ms
+Speed: 1.0ms preprocess, 32.1ms inference, 0.6ms postprocess per image at shape (1, 3, 480, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/4.jpg: 640x640 (no detections), 43.2ms
+Speed: 0.7ms preprocess, 43.2ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/56.jpg: 640x640 1 person, 44.8ms
+Speed: 1.3ms preprocess, 44.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/81.jpg: 640x640 5 bottles, 46.0ms
+Speed: 1.4ms preprocess, 46.0ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/95.jpg: 640x640 2 persons, 43.1ms
+Speed: 1.8ms preprocess, 43.1ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/94.jpg: 640x640 1 person, 2 cups, 43.4ms
+Speed: 1.5ms preprocess, 43.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/80.jpg: 640x480 1 person, 1 bottle, 1 chair, 32.0ms
+Speed: 1.3ms preprocess, 32.0ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/57.jpg: 384x640 1 person, 5 potted plants, 25.1ms
+Speed: 0.8ms preprocess, 25.1ms inference, 0.5ms postprocess per image at shape (1, 3, 384, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/43.jpg: 640x640 1 person, 1 chair, 43.7ms
+Speed: 1.6ms preprocess, 43.7ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/55.jpg: 640x640 1 stop sign, 42.7ms
+Speed: 1.4ms preprocess, 42.7ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/41.jpg: 640x640 1 person, 43.0ms
+Speed: 1.4ms preprocess, 43.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/96.jpg: 640x640 1 cup, 43.6ms
+Speed: 1.4ms preprocess, 43.6ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/82.jpg: 640x640 3 bottles, 1 apple, 42.3ms
+Speed: 1.5ms preprocess, 42.3ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/97.jpg: 640x640 (no detections), 44.7ms
+Speed: 1.4ms preprocess, 44.7ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/40.jpg: 352x640 10 persons, 26.9ms
+Speed: 0.9ms preprocess, 26.9ms inference, 0.4ms postprocess per image at shape (1, 3, 352, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/78.jpg: 640x480 2 persons, 32.4ms
+Speed: 1.0ms preprocess, 32.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/2.jpg: 544x640 1 bottle, 37.7ms
+Speed: 1.2ms preprocess, 37.7ms inference, 0.4ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/50.jpg: 640x640 1 cake, 43.4ms
+Speed: 1.4ms preprocess, 43.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/44.jpg: 384x640 1 person, 1 cell phone, 26.1ms
+Speed: 1.0ms preprocess, 26.1ms inference, 0.6ms postprocess per image at shape (1, 3, 384, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/93.jpg: 640x640 1 person, 42.4ms
+Speed: 1.8ms preprocess, 42.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/87.jpg: 640x640 1 parking meter, 44.7ms
+Speed: 1.4ms preprocess, 44.7ms inference, 1.0ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/86.jpg: 640x640 1 person, 1 refrigerator, 49.7ms
+Speed: 1.6ms preprocess, 49.7ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/92.jpg: 640x640 (no detections), 42.9ms
+Speed: 1.5ms preprocess, 42.9ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/45.jpg: 640x640 1 scissors, 43.7ms
+Speed: 1.4ms preprocess, 43.7ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/3.jpg: 640x640 (no detections), 44.5ms
+Speed: 1.5ms preprocess, 44.5ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/79.jpg: 640x640 (no detections), 44.8ms
+Speed: 1.7ms preprocess, 44.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/53.jpg: 544x640 1 person, 37.2ms
+Speed: 1.3ms preprocess, 37.2ms inference, 0.6ms postprocess per image at shape (1, 3, 544, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/90.jpg: 640x640 1 book, 43.0ms
+Speed: 1.4ms preprocess, 43.0ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/91.jpg: 640x640 (no detections), 44.6ms
+Speed: 1.5ms preprocess, 44.6ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/85.jpg: 640x640 (no detections), 43.6ms
+Speed: 1.4ms preprocess, 43.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/52.jpg: 640x640 5 persons, 1 horse, 42.5ms
+Speed: 1.4ms preprocess, 42.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/CheMed123/46.jpg: 640x640 2 persons, 1 tv, 42.4ms
+Speed: 1.4ms preprocess, 42.4ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196534.jpg: 416x640 1 refrigerator, 27.5ms
+Speed: 1.0ms preprocess, 27.5ms inference, 0.6ms postprocess per image at shape (1, 3, 416, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196480.jpg: 640x640 1 cup, 44.2ms
+Speed: 0.7ms preprocess, 44.2ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196481.jpg: 640x640 (no detections), 44.2ms
+Speed: 0.7ms preprocess, 44.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196532.jpg: 448x640 (no detections), 30.4ms
+Speed: 0.9ms preprocess, 30.4ms inference, 0.3ms postprocess per image at shape (1, 3, 448, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196533.jpg: 640x416 (no detections), 27.6ms
+Speed: 1.1ms preprocess, 27.6ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 416)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196445.jpg: 640x640 (no detections), 44.4ms
+Speed: 0.7ms preprocess, 44.4ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196337.jpg: 448x640 (no detections), 30.0ms
+Speed: 1.1ms preprocess, 30.0ms inference, 0.3ms postprocess per image at shape (1, 3, 448, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196479.jpg: 640x320 (no detections), 26.6ms
+Speed: 0.8ms preprocess, 26.6ms inference, 0.2ms postprocess per image at shape (1, 3, 640, 320)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196531.jpg: 640x608 1 person, 46.0ms
+Speed: 1.5ms preprocess, 46.0ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196530.jpg: 640x544 1 laptop, 38.9ms
+Speed: 1.4ms preprocess, 38.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196487.jpg: 448x640 (no detections), 31.1ms
+Speed: 1.0ms preprocess, 31.1ms inference, 0.3ms postprocess per image at shape (1, 3, 448, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196437.jpg: 640x640 2 tvs, 4 laptops, 1 keyboard, 46.4ms
+Speed: 1.5ms preprocess, 46.4ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196543.jpg: 640x640 2 books, 42.5ms
+Speed: 1.5ms preprocess, 42.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196542.jpg: 640x640 1 tv, 1 microwave, 1 clock, 42.4ms
+Speed: 1.5ms preprocess, 42.4ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196344.jpg: 640x640 1 tv, 1 microwave, 1 clock, 42.3ms
+Speed: 1.5ms preprocess, 42.3ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196540.jpg: 640x640 (no detections), 42.9ms
+Speed: 0.7ms preprocess, 42.9ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196384.jpg: 640x480 1 laptop, 33.4ms
+Speed: 0.9ms preprocess, 33.4ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196409.jpg: 448x640 (no detections), 28.9ms
+Speed: 0.9ms preprocess, 28.9ms inference, 0.2ms postprocess per image at shape (1, 3, 448, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196343.jpg: 640x640 (no detections), 43.6ms
+Speed: 1.5ms preprocess, 43.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196545.jpg: 608x640 1 airplane, 1 bench, 43.3ms
+Speed: 1.2ms preprocess, 43.3ms inference, 0.5ms postprocess per image at shape (1, 3, 608, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196551.jpg: 640x640 1 stop sign, 44.2ms
+Speed: 0.7ms preprocess, 44.2ms inference, 0.9ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196550.jpg: 608x640 1 airplane, 1 bench, 42.9ms
+Speed: 1.2ms preprocess, 42.9ms inference, 0.4ms postprocess per image at shape (1, 3, 608, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196544.jpg: 512x640 1 airplane, 37.0ms
+Speed: 1.1ms preprocess, 37.0ms inference, 0.5ms postprocess per image at shape (1, 3, 512, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196356.jpg: 640x640 1 tv, 1 microwave, 1 clock, 42.5ms
+Speed: 1.5ms preprocess, 42.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196340.jpg: 640x640 1 laptop, 45.8ms
+Speed: 1.5ms preprocess, 45.8ms inference, 0.8ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196368.jpg: 640x416 (no detections), 28.5ms
+Speed: 1.1ms preprocess, 28.5ms inference, 0.2ms postprocess per image at shape (1, 3, 640, 416)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196383.jpg: 640x480 1 bottle, 1 laptop, 32.6ms
+Speed: 0.9ms preprocess, 32.6ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196547.jpg: 640x640 1 tv, 1 microwave, 1 clock, 45.1ms
+Speed: 1.5ms preprocess, 45.1ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196369.jpg: 416x640 1 refrigerator, 27.6ms
+Speed: 1.0ms preprocess, 27.6ms inference, 0.4ms postprocess per image at shape (1, 3, 416, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196355.jpg: 640x640 (no detections), 43.8ms
+Speed: 1.5ms preprocess, 43.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196370.jpg: 640x640 1 laptop, 44.8ms
+Speed: 1.4ms preprocess, 44.8ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196417.jpg: 640x640 (no detections), 43.5ms
+Speed: 0.7ms preprocess, 43.5ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196367.jpg: 448x640 (no detections), 29.8ms
+Speed: 1.0ms preprocess, 29.8ms inference, 0.4ms postprocess per image at shape (1, 3, 448, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196549.jpg: 512x640 1 airplane, 37.2ms
+Speed: 1.2ms preprocess, 37.2ms inference, 0.4ms postprocess per image at shape (1, 3, 512, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196548.jpg: 640x640 2 books, 47.7ms
+Speed: 1.5ms preprocess, 47.7ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196410.jpg: 640x416 (no detections), 37.5ms
+Speed: 1.1ms preprocess, 37.5ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 416)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196438.jpg: 640x544 1 laptop, 39.3ms
+Speed: 1.4ms preprocess, 39.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 544)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196439.jpg: 640x608 1 person, 43.3ms
+Speed: 1.6ms preprocess, 43.3ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 608)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196411.jpg: 416x640 1 refrigerator, 31.2ms
+Speed: 1.0ms preprocess, 31.2ms inference, 0.4ms postprocess per image at shape (1, 3, 416, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196413.jpg: 640x480 1 laptop, 36.2ms
+Speed: 1.0ms preprocess, 36.2ms inference, 0.5ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196412.jpg: 640x480 1 bottle, 1 laptop, 35.3ms
+Speed: 1.3ms preprocess, 35.3ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 480)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196529.jpg: 640x640 2 tvs, 4 laptops, 1 keyboard, 62.1ms
+Speed: 1.6ms preprocess, 62.1ms inference, 0.8ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196338.jpg: 640x416 (no detections), 30.7ms
+Speed: 1.1ms preprocess, 30.7ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 416)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196489.jpg: 416x640 1 refrigerator, 29.6ms
+Speed: 1.0ms preprocess, 29.6ms inference, 0.6ms postprocess per image at shape (1, 3, 416, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196488.jpg: 640x416 (no detections), 30.9ms
+Speed: 1.1ms preprocess, 30.9ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 416)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196463.jpg: 640x320 (no detections), 26.1ms
+Speed: 0.8ms preprocess, 26.1ms inference, 0.2ms postprocess per image at shape (1, 3, 640, 320)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196477.jpg: 640x640 1 cup, 49.0ms
+Speed: 0.7ms preprocess, 49.0ms inference, 0.7ms postprocess per image at shape (1, 3, 640, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196339.jpg: 416x640 1 refrigerator, 28.9ms
+Speed: 1.2ms preprocess, 28.9ms inference, 0.9ms postprocess per image at shape (1, 3, 416, 640)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196507.jpg: 640x448 1 cup, 1 bowl, 36.2ms
+Speed: 1.1ms preprocess, 36.2ms inference, 0.6ms postprocess per image at shape (1, 3, 640, 448)
+
+image 1/1 /Users/melatdagnachew/Downloads/10 acadamy/medical-telegram-warehouse/data/raw/images/tikvahpharma/196465.jpg: 640x448 1 cup, 1 bowl, 33.1ms
+Speed: 1.1ms preprocess, 33.1ms inference, 0.4ms postprocess per image at shape (1, 3, 640, 448)
+
+Saved 415 detections to data/processed/detections.csv

@@ -1,0 +1,22 @@
+[0m19:29:54  Running with dbt=1.12.0-b3
+[0m19:29:54  Registered adapter: postgres=1.10.2
+[0m19:29:54  Found 5 models, 10 data tests, 475 macros
+[0m19:29:54  
+[0m19:29:54  Concurrency: 1 threads (target='dev')
+[0m19:29:54  
+[0m19:29:55  1 of 5 START sql view model raw.stg_telegram_messages .......................... [RUN]
+[0m19:29:55  1 of 5 OK created sql view model raw.stg_telegram_messages ..................... [[32mCREATE VIEW[0m in 0.07s]
+[0m19:29:55  2 of 5 START sql table model raw.dim_channels .................................. [RUN]
+[0m19:29:55  2 of 5 OK created sql table model raw.dim_channels ............................. [[32mSELECT 3[0m in 0.05s]
+[0m19:29:55  3 of 5 START sql table model raw.dim_dates ..................................... [RUN]
+[0m19:29:55  3 of 5 OK created sql table model raw.dim_dates ................................ [[32mSELECT 56[0m in 0.03s]
+[0m19:29:55  4 of 5 START sql table model raw.fct_messages .................................. [RUN]
+[0m19:29:55  4 of 5 OK created sql table model raw.fct_messages ............................. [[32mSELECT 278[0m in 0.03s]
+[0m19:29:55  5 of 5 START sql view model raw.fct_image_detections ........................... [RUN]
+[0m19:29:55  5 of 5 OK created sql view model raw.fct_image_detections ...................... [[32mCREATE VIEW[0m in 0.02s]
+[0m19:29:55  
+[0m19:29:55  Finished running 3 table models, 2 view models in 0 hours 0 minutes and 0.45 seconds (0.45s).
+[0m19:29:55  
+[0m19:29:55  [32mCompleted successfully[0m
+[0m19:29:55  
+[0m19:29:55  Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
